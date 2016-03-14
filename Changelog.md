@@ -1,0 +1,20 @@
+**0.3.3 [Oct 2014]**
+* More coats of paint
+* Separated additional UI styles to another style sheet
+
+**0.3.2 [Oct 2014]**
+* New color schemes
+* Corrected width of Panel
+
+**0.3.1 [Aug 2014]**
+* Load animation
+* Edit node's title
+* enable edit title based on flag
+* code optimization
+
+**0.2.7 [Aug 2014]**
+* Code Generation for nodes of current layout
+
+**0.2.5 [Aug 2014]**
+* modify base code
+* UI changes
