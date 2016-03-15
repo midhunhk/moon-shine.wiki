@@ -1,3 +1,8 @@
+**0.3.4 [Mar 2016]**
+* Highlight a node with a border if the title can be edited
+* Removed outline for selected button
+* Make generated text selectable
+
 **0.3.3 [Oct 2014]**
 * More coats of paint
 * Separated additional UI styles to another style sheet
