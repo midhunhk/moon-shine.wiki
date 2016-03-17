@@ -2,6 +2,7 @@
 * Highlight a node with a border if the title can be edited
 * Removed outline for selected button
 * Make generated text selectable
+* Moved "data" to data.js decoupling from app-code
 
 **0.3.3 [Oct 2014]**
 * More coats of paint
