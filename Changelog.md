@@ -1,3 +1,11 @@
+**0.3.5 [Mar 2016]**
+* Changed data to JSON format
+* Changed configurations to JSON format
+* Reset the border for the previously highlighted node
+* Prevent backspace key from navigating out of the app
+* Code refactor and cleanup
+* Codegen updated for generating data in JSON format
+
 **0.3.4 [Mar 2016]**
 * Highlight a node with a border if the title can be edited
 * Removed outline for selected button
