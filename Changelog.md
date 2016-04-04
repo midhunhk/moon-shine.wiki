@@ -1,3 +1,6 @@
+**0.3.5 [Apr 2016]**
+* Dynamically add new node (Experimental)
+
 **0.3.5 [Mar 2016]**
 * Changed data to JSON format
 * Changed configurations to JSON format
